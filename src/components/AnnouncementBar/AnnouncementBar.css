@@ -1,0 +1,8 @@
+.announcement-bar {
+  font-size: 14px;
+}
+
+.announcement-bar select {
+  outline: none;
+  cursor: pointer;
+}

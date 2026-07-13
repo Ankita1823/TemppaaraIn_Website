@@ -1,0 +1,8 @@
+.sidebar-categories li {
+  font-size: 14px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+.sidebar-categories li:hover {
+  color: var(--primary-color);
+}

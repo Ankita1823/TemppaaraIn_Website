@@ -1,0 +1,235 @@
+:root {
+  --primary-color: #db4444;
+  --transition: 0.3s ease;
+  --gradient-bg: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 50%, #0a0a0a 100%);
+}
+
+.footer {
+  overflow: hidden;
+  background: var(--gradient-bg);
+  padding: 5rem 0 2.5rem;
+  color: white;
+  position: relative;
+}
+
+.footer::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.1), transparent);
+}
+
+.footer .row {
+  align-items: flex-start;
+}
+
+.footer h4 {
+  margin-bottom: 1.5rem !important;
+  font-size: 1.6rem;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.footer h5 {
+  margin-bottom: 1rem !important;
+  font-size: 1.15rem;
+  font-weight: 600;
+}
+
+.footer h6 {
+  margin-bottom: 1.25rem !important;
+  white-space: nowrap;
+  font-size: 1.05rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.footer p {
+  line-height: 1.7;
+  margin-bottom: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.footer .subscribe-form {
+  overflow: hidden;
+  border-radius: 8px;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+  transition: var(--transition);
+}
+
+.footer .subscribe-form:hover,
+.footer .subscribe-form:focus-within {
+  background: rgba(255,255,255,0.12);
+  border-color: rgba(255,255,255,0.2);
+  box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+}
+
+.footer .subscribe-form input {
+  background: transparent;
+  color: white;
+  padding: 0.8rem 1rem;
+}
+
+.footer .subscribe-form input::placeholder {
+  color: rgba(255,255,255,0.5) !important;
+}
+
+.footer .subscribe-form input:focus {
+  outline: none;
+  box-shadow: none;
+}
+
+.footer .subscribe-form button {
+  background: var(--primary-color);
+  padding: 0.8rem 1.5rem;
+  transition: var(--transition);
+}
+
+.footer .subscribe-form button:hover {
+  background: #c13636;
+  transform: translateY(-1px);
+}
+
+.footer .qr-code {
+  flex-shrink: 0;
+  width: 100px;
+  height: 100px;
+  background: white;
+  border-radius: 8px;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 20px rgba(255,255,255,0.1);
+  transition: var(--transition);
+}
+
+.footer .qr-code:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 8px 30px rgba(255,255,255,0.15);
+}
+
+.footer .google-play-btn,
+.footer .app-store-btn {
+  background: white;
+  color: black;
+  border-radius: 8px;
+  padding: 0.4rem 0.85rem;
+  height: auto;
+  min-height: 48px;
+  min-width: 130px;
+  transition: var(--transition);
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(255,255,255,0.1);
+}
+
+.footer .google-play-btn:hover,
+.footer .app-store-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 25px rgba(255,255,255,0.18);
+}
+
+.footer .footer-link {
+  transition: var(--transition);
+  display: inline-block;
+  padding: 0.25rem 0;
+}
+
+.footer .footer-link:hover {
+  color: var(--primary-color) !important;
+  transform: translateX(5px);
+}
+
+.footer .footer-link::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 1px;
+  background: var(--primary-color);
+  transition: width var(--transition);
+  margin-top: 2px;
+}
+
+.footer .footer-link:hover::after {
+  width: 100%;
+}
+
+.footer .social-links {
+  justify-content: flex-start;
+  gap: 1rem;
+}
+
+.footer .social-link {
+  transition: var(--transition);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  background: rgba(255,255,255,0.08);
+  border: 1px solid rgba(255,255,255,0.12);
+}
+
+.footer .social-link:hover {
+  color: white !important;
+  background: var(--primary-color);
+  transform: translateY(-4px) rotate(5deg);
+  box-shadow: 0 8px 25px rgba(219, 68, 68, 0.4);
+  border-color: var(--primary-color);
+}
+
+.footer .footer-divider {
+  border-color: rgba(255,255,255,0.12) !important;
+  border-width: 1px;
+  margin: 3rem 0 2rem !important;
+}
+
+.footer .text-muted {
+  color: rgba(255,255,255,0.65) !important;
+}
+
+@media (max-width: 991.98px) {
+  .footer {
+    padding: 4rem 0 2rem;
+  }
+  
+  .footer h6 {
+    white-space: normal;
+  }
+}
+
+@media (max-width: 767.98px) {
+  .footer .row {
+    gap: 2.5rem;
+  }
+  
+  .footer h4 {
+    font-size: 1.5rem;
+  }
+}
+
+@media (max-width: 576px) {
+  .footer {
+    padding: 3rem 0 1.5rem;
+  }
+  
+  .footer .qr-code {
+    width: 90px;
+    height: 90px;
+  }
+  
+  .footer .social-links {
+    justify-content: center;
+  }
+  
+  .footer .google-play-btn,
+  .footer .app-store-btn {
+    min-width: 120px;
+  }
+}
