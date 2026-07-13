@@ -1,4 +1,4 @@
-import React, { useState, useCallback } from 'react';
+import React, { useState } from 'react';
 import './ProductImageUpload.css';
 
 const ProductImageUpload = ({ onImageChange, maxSizeMB = 5, allowedFormats = ['image/jpeg', 'image/png', 'image/webp'] }) => {
@@ -45,24 +45,24 @@ const ProductImageUpload = ({ onImageChange, maxSizeMB = 5, allowedFormats = ['i
     }
   };
 
-  const onDragOver = useCallback((e) => {
+  const onDragOver = (e) => {
     e.preventDefault();
     setIsDragging(true);
-  }, []);
+  };
 
-  const onDragLeave = useCallback((e) => {
+  const onDragLeave = (e) => {
     e.preventDefault();
     setIsDragging(false);
-  }, []);
+  };
 
-  const onDrop = useCallback((e) => {
+  const onDrop = (e) => {
     e.preventDefault();
     setIsDragging(false);
     const file = e.dataTransfer.files[0];
     if (file) {
       handleFile(file);
     }
-  }, []);
+  };
 
   const removeImage = () => {
     setPreview(null);

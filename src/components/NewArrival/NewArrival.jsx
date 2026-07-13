@@ -30,7 +30,7 @@ const NewArrival = () => {
               <div className="new-arrival-content">
                 <h3 className="fw-bold mb-1">PlayStation 5</h3>
                 <p className="mb-3 small opacity-75">Black and white version of the PS5 coming out on sale.</p>
-                <a href="#" className="text-white text-decoration-none pb-1 border-bottom border-white w-fit">Shop Now</a>
+                <a href="/shop" className="text-white text-decoration-none pb-1 border-bottom border-white w-fit">Shop Now</a>
               </div>
             </div>
           </div>
@@ -55,7 +55,7 @@ const NewArrival = () => {
                   <div className="new-arrival-content">
                     <h4 className="fw-bold mb-1">Women's Collections</h4>
                     <p className="mb-2 small opacity-75">Featured woman collections that give you another vibe.</p>
-                    <a href="#" className="text-white text-decoration-none pb-1 border-bottom border-white w-fit">Shop Now</a>
+                    <a href="/" className="text-white text-decoration-none pb-1 border-bottom border-white w-fit">Shop Now</a>
                   </div>
                 </div>
               </div>
@@ -78,7 +78,7 @@ const NewArrival = () => {
                   <div className="new-arrival-content">
                     <h6 className="fw-bold mb-1">Speakers</h6>
                     <p className="mb-2 small opacity-75">Amazon wireless speakers</p>
-                    <a href="#" className="text-dark text-decoration-none pb-1 border-bottom border-dark w-fit">Shop Now</a>
+                    <a href="/shop/speakers" className="text-dark text-decoration-none pb-1 border-bottom border-dark w-fit">Shop Now</a>
                   </div>
                 </div>
               </div>
@@ -101,7 +101,7 @@ const NewArrival = () => {
                   <div className="new-arrival-content">
                     <h6 className="fw-bold mb-1">Perfume</h6>
                     <p className="mb-2 small opacity-75">GUCCI INTENSE OUD EDP</p>
-                    <a href="#" className="text-dark text-decoration-none pb-1 border-bottom border-dark w-fit">Shop Now</a>
+                    <a href="/shop/perfume" className="text-dark text-decoration-none pb-1 border-bottom border-dark w-fit">Shop Now</a>
                   </div>
                 </div>
               </div>

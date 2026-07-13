@@ -23,7 +23,7 @@ const HeroBanner = () => {
                   <span className="fs-5">iPhone 14 Series</span>
                 </div>
                 <h1 className="fw-bold mb-4">Up to 10%<br/>off Voucher</h1>
-                <a href="#" className="text-white border-bottom border-white pb-1 text-decoration-none d-inline-flex align-items-center">
+                <a href="/" className="text-white border-bottom border-white pb-1 text-decoration-none d-inline-flex align-items-center" aria-label="Shop now">
                   Shop Now 
                   <svg className="ms-2" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M14 5l7 7m0 0l-7 7m7-7H3" /></svg>
                 </a>
